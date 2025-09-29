@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chocolates Artesanales Bolivianos</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #5e2a0f, #d4a373);
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 1.5rem;
+    }
+    nav a {
+      color: #fff;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffd6a5;
+    }
+    section {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    #inicio {
+      background: url('https://images.unsplash.com/photo-1613470209428-5b0e3c6329f3') no-repeat center/cover;
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    #inicio h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      background: rgba(0,0,0,0.5);
+      padding: 0.5rem 1rem;
+      border-radius: 10px;
+    }
+    #nosotros, #sabores, #contacto {
+      max-width: 900px;
+      margin: auto;
+    }
+    #sabores .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 1rem;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+    }
+    footer {
+      background: #5e2a0f;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+    .social a {
+      margin: 0 10px;
+      color: #fff;
+      font-size: 1.5rem;
+      transition: color 0.3s;
+    }
+    .social a:hover {
+      color: #ffd6a5;
+    }
+  </style>
+  <script src="https://kit.fontawesome.com/4d9c8a7b1b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <h1>Chocolates Artesanales</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#sabores">Sabores</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Bienvenido a la Dulzura Boliviana</h2>
+    <p>Sabores únicos, hechos con amor y tradición</p>
+  </section>
+
+  <section id="nosotros">
+    <h2>Nuestra Historia</h2>
+    <p>Somos un emprendimiento boliviano que busca revalorizar los sabores autóctonos de nuestra tierra a través de chocolates artesanales únicos. Cada bombón cuenta una historia, hecha a mano con dedicación y pasión.</p>
+  </section>
+
+  <section id="sabores">
+    <h2>Nuestros Sabores</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1606313564200-e6a89b01eaa6" alt="Chocolate Coca">
+        <h3>Chocolate con Coca</h3>
+        <p>Una fusión energética que honra la hoja sagrada andina.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1612197527277-7d45021a1a41" alt="Chocolate Cañahua">
+        <h3>Chocolate con Cañahua</h3>
+        <p>Un superalimento ancestral convertido en placer dulce.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1610631611332-9f8f8a0a9bdb" alt="Chocolate Tradicional">
+        <h3>Chocolate Tradicional</h3>
+        <p>El sabor clásico, hecho con cacao de calidad boliviana.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <p>Síguenos en nuestras redes sociales o escríbenos directamente:</p>
+    <div class="social">
+      <a href="https://wa.me/591XXXXXXXX" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Chocolates Artesanales Bolivianos | Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
